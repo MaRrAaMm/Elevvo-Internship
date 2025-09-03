@@ -1,0 +1,107 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+body{
+    background:#f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+.contact-form{
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    padding: 40px;
+    width: 100%;
+    max-width: 600px;
+}
+.form-title{
+    margin-bottom: 25px;
+    color: #222;
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+}
+.form-group{
+    margin-bottom: 18px;
+}
+label{
+    display: block;
+    margin-bottom: 6px;
+    color: #222;
+    font-weight: 500;
+}
+input, textarea{
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: border-color 0.25s, box-shadow 0.25s;
+}
+input:focus, textarea:focus{
+    border-color: #7116d2;
+    box-shadow: 0 0 0 3px rgba(52,152,219,0.15);
+    outline: none;
+    background: #fff;
+}
+
+textarea{
+    min-height: 120px;
+    resize: vertical;
+}
+.primary-btn{
+    background: linear-gradient(135deg, #3498db, #2ecc71);
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 10px;
+    width: 100%;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.primary-btn:hover{
+    opacity: 0.95;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(46, 204, 113, 0.3);
+}
+.error{
+    color:#e74c3c;
+    font-size: 13px;
+    margin-top: 5px;
+    display: none;
+}
+.status{
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #2ecc71;
+}
+
+.form-desc{
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+@media(max-width:480px){
+    .contact-form{
+        padding: 25px;
+    }
+    .form-title{
+        font-size: 22px;
+    }
+    input, textarea{
+        padding: 12px;
+        font-size: 14px;
+    }
+}
